@@ -1,2 +1,2 @@
 # Explore-Github
-initialize the git tools
+initialize the git tools with me
